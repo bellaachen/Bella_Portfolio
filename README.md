@@ -31,7 +31,7 @@ I use AI (Claude, ChatGPT) to move from idea to a testable prototype faster; pro
 | Merchant CRM Platform | [Case study](https://bellaachen.github.io/Bella_Portfolio/crm/case-study.html) · [Prototype](https://bellaachen.github.io/Bella_Portfolio/crm/prototype.html) |
 | AI Chart — Chart Analysis Concept | [Prototype](https://bellaachen.github.io/Bella_Portfolio/ai-chart-lens/prototype.html) |
 | Product thinking | [Designing a Reliable Symbol Management System](https://bellaachen.github.io/Bella_Portfolio/product-thinking/symbol-management.html) · [How I Use AI in My PM Work](https://bellaachen.github.io/Bella_Portfolio/product-thinking/ai-pm-workflow.html) ([Prototype](https://bellaachen.github.io/Bella_Portfolio/product-thinking/order-book-prototype.html)) |
-| Lab | [Career Bingo · 職場賓果](https://bellaachen.github.io/career-bingo/) · [Which Cat Are You? · 你是哪一種貓咪](https://bellaachen.github.io/which-cat-are-you/) · [Story Writer skill](ai-workflow/story-writer) · [Design system](design-system) |
+| Lab | [Bella’s Stamp Book · 貝拉的集章手冊](https://bellaachen.github.io/Bella_Portfolio/stamp-book/) · [Career Bingo · 職場賓果](https://bellaachen.github.io/career-bingo/) · [Which Cat Are You? · 你是哪一種貓咪](https://bellaachen.github.io/which-cat-are-you/) · [Story Writer skill](ai-workflow/story-writer) · [Design system](design-system) |
 
 **Contact:** [LinkedIn](https://www.linkedin.com/in/bella-chen-2ba68a141/) · [GitHub](https://github.com/bellaachen)
 
@@ -69,6 +69,7 @@ A static site published with GitHub Pages from the `main` branch root. No build 
 | `credit/` | Credit Card Reward Recommender (Rebuild): case study and prototype |
 | `crm/` | Merchant CRM Platform: case study and prototype |
 | `ai-chart-lens/` | AI Chart concept prototype |
+| `stamp-book/` | Bella’s Stamp Book — bilingual demo of a habit tracker, with sample records |
 | `product-thinking/` | Product thinking articles |
 | `ai-workflow/story-writer/` | Story Writer — a Claude skill that turns a brief into dev-ready Jira stories |
 | `design-system/` | **Design system** — `tokens.css` (single source of all colours, fonts, radii) and the rules behind the site |

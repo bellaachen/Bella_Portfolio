@@ -108,6 +108,7 @@
     'Small things I build with AI.': '我用 AI 做的小東西。',
     'Side projects outside my day job — designed, built and shipped end-to-end.': '工作之外的個人專案，從設計、開發到上線都自己完成。',
     'AI spec reviewer, tested with blind reviews and the Claude API.': 'AI 規格審查工具，經過盲測與 Claude API 測試。', 'Try the demo ↗': '看示範 ↗',
+    'Bella’s Stamp Book': '貝拉的集章手冊', 'A habit tracker that feels like real stamping, starring my own cat.': '像真的在蓋章的習慣手冊，主角是我家的貓。', 'Press a stamp ↗': '來蓋章 ↗',
     'Bilingual tech-workplace bingo, live on the web.': '中英雙語的科技職場賓果，已上線可玩。', 'Play it ↗': '來玩 ↗',
     'Which Cat Are You?': '你是哪一種貓咪？',
     '12 questions, 16 cats — a bilingual just-for-fun quiz.': '12 道情境題、16 種貓咪的雙語趣味測驗。', 'Take the quiz ↗': '來測驗 ↗',
